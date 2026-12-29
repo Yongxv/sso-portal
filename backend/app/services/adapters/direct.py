@@ -4,7 +4,7 @@
 浏览器记住会话后，后续点击基本等同于直接进入。
 
 config:
-  url: http://172.16.4.114:898/root/#/index   # 系统访问地址
+  url: http://10.0.0.32:898/root/#/index   # 系统访问地址
 """
 from ...models import User
 from .base import BaseAdapter, LaunchResult

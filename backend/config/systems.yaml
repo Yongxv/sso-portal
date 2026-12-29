@@ -12,7 +12,7 @@
 # ============================================================
 
 portal:
-  title: "星宇统一门户"
+  title: "企业统一门户"
   subtitle: "一次登录 · 通行各业务系统"
 
 systems:
@@ -25,7 +25,7 @@ systems:
     color: "#7c3aed"
     adapter: direct_link
     config:
-      url: "https://crm.xyl.cn/"
+      url: "https://crm.example.com/"
 
   # ---------- 2. SRM：SPA 登录 ----------
   - id: srm
@@ -35,10 +35,10 @@ systems:
     color: "#0d9488"
     adapter: direct_link
     config:
-      url: "https://srm.xyl.cn/"
+      url: "https://srm.example.com/"
 
   # ---------- 3. LIMS：实验室信息管理 ----------
-  # 系统由试验中心维护（对接人 顾淼/徐思晨），项目部对接 罗玮玢
+  # 系统由试验中心维护（对接人 试验中心管理员/试验中心接口人），项目部对接 项目部对接人
   # 该站返回 X-Frame-Options: SAMEORIGIN，不能被内嵌；登录页带 captcha
   - id: lims
     name: LIMS
@@ -47,7 +47,7 @@ systems:
     color: "#ea580c"
     adapter: direct_link
     config:
-      url: "http://172.16.4.176/"
+      url: "http://10.0.0.31/"
 
   # ---------- 4. PCM：Vue SPA，前端路由 #/index ----------
   - id: pcm
@@ -57,7 +57,7 @@ systems:
     color: "#0284c7"
     adapter: direct_link
     config:
-      url: "http://172.16.4.114:898/root/#/index"
+      url: "http://10.0.0.32:898/root/#/index"
 
   # ---------- 5. 项目评审系统 ----------
   - id: review
@@ -67,7 +67,7 @@ systems:
     color: "#be185d"
     adapter: direct_link
     config:
-      url: "https://crm.xyl.cn/ruoyi-ui-process/"
+      url: "https://crm.example.com/ruoyi-ui-process/"
 
   # ---------- 6. NC：客户端系统（Uclient）----------
   # 网页无法直接打开客户端，卡片点开是一页「连接信息＋安装指引」
@@ -79,9 +79,9 @@ systems:
     adapter: client_app
     config:
       client: "用友 Uclient 客户端"
-      server_address: "172.16.100.181:80"
-      download_path: "\\\\172.16.98.2\\soft"
-      note: "账号由信息中心徐含嵩发放，密码区分大小写，输错 3 次锁定，需管理员重置；首次登录会强制改密码。"
+      server_address: "10.0.0.10:80"
+      download_path: "\\\\10.0.0.20\\soft"
+      note: "账号由信息中心信息中心管理员发放，密码区分大小写，输错 3 次锁定，需管理员重置；首次登录会强制改密码。"
 
   # ---------- 7. TC：客户端系统（Teamcenter）----------
   - id: tc
@@ -92,7 +92,7 @@ systems:
     adapter: client_app
     config:
       client: "Teamcenter 客户端"
-      server_address: ""   # ← 待补：TC 服务器地址（问项目部 TC 专员 齐正坤）
-      download_path: "\\\\172.16.98.2\\soft"
-      note: "登录不上先清 TC 缓存；仍不行联系项目部 TC 专员 齐正坤。设计变更、评审归档都在 TC 里流转。"
+      server_address: ""   # ← 待补：TC 服务器地址（问项目部 TC 专员 TC 系统管理员）
+      download_path: "\\\\10.0.0.20\\soft"
+      note: "登录不上先清 TC 缓存；仍不行联系项目部 TC 专员 TC 系统管理员。设计变更、评审归档都在 TC 里流转。"
 

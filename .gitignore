@@ -1,0 +1,35 @@
+# ===== 通用 =====
+.DS_Store
+Thumbs.db
+*.log
+
+# ===== 密钥与本地环境 =====
+.env
+.env.local
+backend/.env
+deploy/.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ===== Node / 前端 =====
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+
+# ===== 运行数据 =====
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+frontend/vite.log

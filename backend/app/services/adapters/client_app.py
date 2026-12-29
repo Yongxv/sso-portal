@@ -5,8 +5,8 @@
 
 config:
   client:         客户端名称，如 "用友 Uclient"
-  server_address: 服务器/应用地址，如 "172.16.100.181:80"
-  download_path:  安装包共享路径，如 "\\\\172.16.98.2\\soft"
+  server_address: 服务器/应用地址，如 "10.0.0.10:80"
+  download_path:  安装包共享路径，如 "\\\\10.0.0.20\\soft"
   note:           补充说明（账号怎么申请、密码怎么重置）
 """
 import html as html_mod

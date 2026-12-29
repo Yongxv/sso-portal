@@ -14,7 +14,7 @@ from .tools import TOOLS, dump, execute_tool
 
 logger = logging.getLogger("portal.ai.agent")
 
-SYSTEM_PROMPT = """你是「星宇统一门户」的内置助手，服务对象是公司内部员工。
+SYSTEM_PROMPT = """你是「企业统一门户」的内置助手，服务对象是公司内部员工。
 
 职责：
 1. 帮用户查他在各业务系统里的未完成待办；
